@@ -74,11 +74,17 @@
   let courant = jourCourant();
   const ouvrable = (n) => n <= Math.min(courant, NB_PORTES);
 
+  // The drawing behind each door. Each row starts one step further, so neighbours differ.
+  // The 24th gets the Christmas star.
+  const MOTIFS = ['etoile', 'coquillage', 'algue', 'moule', 'etoile-de-mer', 'corail'];
+  const motif = (n) => (n === NB_PORTES ? 'etoile' : MOTIFS[(n - 1 + Math.floor((n - 1) / 6)) % MOTIFS.length]);
+
   function construire() {
     for (let n = 1; n <= NB_PORTES; n++) {
       const li = modele.content.firstElementChild.cloneNode(true);
       li.querySelector('button').dataset.jour = n;
       li.querySelector('.num').textContent = n;
+      li.querySelector('.dedans').append($(`[data-motif="${motif(n)}"]`).content.cloneNode(true));
       liste.append(li);
     }
   }
@@ -128,8 +134,8 @@
     const deja = bouton.parentElement.classList.contains('ouverte');
     bouton.parentElement.classList.add('ouverte');
     remplirCarte(n);
-    // Let the door swing open before the card shows.
-    setTimeout(() => carte.open || carte.showModal(), deja || reduit ? 0 : 700);
+    // Let the door swing open, and give a moment to see what's inside, before the card shows.
+    setTimeout(() => carte.open || carte.showModal(), deja || reduit ? 0 : 2200);
   }
 
   let minuterie;

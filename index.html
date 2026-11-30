@@ -17,10 +17,10 @@
   <!-- Browsers keep these files 10 minutes: bump ?v= when style.css or calendrier.js changes,
        so a new page never loads with an old file. -->
   <link rel="stylesheet" href="crevette.css">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <script src="crevette.js" defer></script>
   <script src="jours.js" defer></script>
-  <script src="calendrier.js?v=3" defer></script>
+  <script src="calendrier.js?v=4" defer></script>
 </head>
 <body>
   <p class="bandeau-test" data-test hidden></p>
@@ -78,15 +78,60 @@
   <template data-modele>
     <li class="case">
       <button class="case-bouton" type="button">
-        <span class="dedans">
-          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 61 38h34L67 58l11 34-28-20-28 20 11-34L5 38h34z"/></svg>
-        </span>
+        <span class="dedans"></span>
         <span class="porte">
           <span class="face"><span class="num"></span></span>
           <span class="dos"></span>
         </span>
       </button>
     </li>
+  </template>
+
+  <!-- What's behind the doors: calendrier.js puts one drawing in each. -->
+  <template data-motif="etoile">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 61 38h34L67 58l11 34-28-20-28 20 11-34L5 38h34z"/></svg>
+  </template>
+  <template data-motif="etoile-de-mer">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M39.4 38.4Q43.2 25.8 50 9Q56.8 25.8 60.6 38.4Q73.7 38.2 91.8 39.4Q77.9 51 67.1 58.6Q71.4 71 75.9 88.6Q60.5 79 50 71Q39.5 79 24.1 88.6Q28.6 71 32.9 58.6Q22.1 51 8.2 39.4Q26.3 38.2 39.4 38.4Z"/>
+      <g class="point"><circle cx="50" cy="53" r="3.4"/><circle cx="50" cy="29" r="2.6"/><circle cx="72.8" cy="45.6" r="2.6"/><circle cx="64.1" cy="72.4" r="2.6"/><circle cx="35.9" cy="72.4" r="2.6"/><circle cx="27.2" cy="45.6" r="2.6"/></g>
+    </svg>
+  </template>
+  <template data-motif="coquillage">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M37 80h26l-4 13H41z"/>
+      <path d="M50 85 11.4 49.6Q7.4 37.8 19.4 34.3Q20.8 21.9 33.1 23.8Q39.6 13.1 50 20Q60.4 13.1 66.9 23.8Q79.2 21.9 80.6 34.3Q92.6 37.8 88.6 49.6Z"/>
+      <path class="trait" d="M50 85 19.4 34.3M50 85 33.1 23.8M50 85V20M50 85 66.9 23.8M50 85 80.6 34.3"/>
+    </svg>
+  </template>
+  <template data-motif="algue">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <g class="ruban-bord">
+        <path d="M50 96C40 80 62 68 50 52S58 26 48 10"/><path d="M30 96C22 84 38 74 28 62S26 42 20 33"/><path d="M70 96C78 82 64 72 74 60S78 44 82 35"/>
+      </g>
+      <g class="ruban">
+        <path d="M50 96C40 80 62 68 50 52S58 26 48 10"/><path d="M30 96C22 84 38 74 28 62S26 42 20 33"/><path d="M70 96C78 82 64 72 74 60S78 44 82 35"/>
+      </g>
+      <g class="trait"><circle cx="72" cy="18" r="4.5"/><circle cx="82" cy="8" r="2.6"/></g>
+    </svg>
+  </template>
+  <template data-motif="moule">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <g transform="rotate(-32 50 52)">
+        <path class="sombre" d="M50 8C64 8 76 40 73 66 71 86 59 94 50 94S29 86 27 66C24 40 36 8 50 8Z"/>
+        <path class="trait-clair" d="M33 70Q50 86 67 70M37 54Q50 66 63 54M42 38Q50 46 58 38"/>
+      </g>
+    </svg>
+  </template>
+  <template data-motif="corail">
+    <svg class="epais" viewBox="0 0 100 100" aria-hidden="true">
+      <g class="ruban-bord">
+        <path d="M50 94V30M50 72Q34 66 32 46M33 56Q22 52 20 38M50 62Q66 56 68 40M67 50Q78 46 80 32M50 46Q41 38 40 24"/>
+      </g>
+      <g class="ruban">
+        <path d="M50 94V30M50 72Q34 66 32 46M33 56Q22 52 20 38M50 62Q66 56 68 40M67 50Q78 46 80 32M50 46Q41 38 40 24"/>
+      </g>
+    </svg>
   </template>
 </body>
 </html>

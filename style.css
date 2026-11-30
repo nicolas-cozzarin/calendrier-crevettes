@@ -277,8 +277,9 @@ body {
 .guirlande i:nth-child(3n + 2) {
   color: var(--blanc);
 }
+/* a deeper blue than --bleu, so it reads as blue next to the white bulb */
 .guirlande i:nth-child(3n) {
-  color: var(--bleu);
+  color: #3d6bff;
 }
 .guirlande i::before {
   content: "";
@@ -384,12 +385,47 @@ body {
   background: var(--grain), var(--bleu-pale);
   box-shadow: inset 7px 7px 0 rgb(0 25 46 / 0.28);
 }
+/* the drawings: yellow with a navy outline, like the shrimp */
 .dedans svg {
-  width: 52%;
+  width: 60%;
   fill: var(--jaune);
   stroke: var(--marine);
   stroke-width: 5;
   stroke-linejoin: round;
+  stroke-linecap: round;
+  overflow: visible;
+}
+.dedans .trait {
+  fill: none;
+  stroke-width: 4;
+}
+.dedans .point {
+  fill: var(--marine);
+  stroke: none;
+}
+.dedans .sombre {
+  fill: var(--marine);
+}
+.dedans .trait-clair {
+  fill: none;
+  stroke: var(--bleu);
+  stroke-width: 4;
+}
+/* seaweed and coral: a wide navy stroke under a narrow yellow one */
+.dedans .ruban-bord {
+  fill: none;
+  stroke-width: 17;
+}
+.dedans .ruban {
+  fill: none;
+  stroke: var(--jaune);
+  stroke-width: 8;
+}
+.dedans .epais .ruban-bord {
+  stroke-width: 21;
+}
+.dedans .epais .ruban {
+  stroke-width: 11;
 }
 .ouverte .dedans svg {
   animation: etoile 0.6s 0.35s cubic-bezier(0.3, 1.6, 0.5, 1) both;

@@ -14,11 +14,13 @@
   <meta name="theme-color" content="#9cb3f7">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Browsers keep these files 10 minutes: bump ?v= when style.css or calendrier.js changes,
+       so a new page never loads with an old file. -->
   <link rel="stylesheet" href="crevette.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
   <script src="crevette.js" defer></script>
   <script src="jours.js" defer></script>
-  <script src="calendrier.js" defer></script>
+  <script src="calendrier.js?v=3" defer></script>
 </head>
 <body>
   <p class="bandeau-test" data-test hidden></p>
@@ -56,7 +58,7 @@
 
   <footer class="pied">
     <a class="btn" href="https://www.instagram.com/lavoixdescrevettes/" target="_blank" rel="noopener noreferrer">
-      <svg class="insta" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="insta-point" cx="17.4" cy="6.6" r="1.3"/></svg>
+      <svg class="insta" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor" stroke="none"/></svg>
       Suis-nous sur Insta
     </a>
   </footer>

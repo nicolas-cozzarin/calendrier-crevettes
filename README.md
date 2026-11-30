@@ -77,4 +77,5 @@ The `github.io` address then redirects to the domain, and `?jour=` stops working
 | `crevette.js`, `crevette.css`, `crevette-jaune.png` | the live shrimp from lavoixdescrevettes.org, unchanged |
 | `fonts/` | Bricolage Grotesque (SIL Open Font License) |
 | `favicon.svg` | the shrimp icon from lavoixdescrevettes.org |
+| `partage.jpg` | the preview image when the link is shared (WhatsApp, social networks) |
 | `.nojekyll` | tells GitHub Pages to serve the files as they are |

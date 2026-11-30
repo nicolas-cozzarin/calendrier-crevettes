@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Nothing loads from another site: no fonts, no analytics, no cookies. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Le calendrier de l’Avent des crevettes</title>
+  <meta name="description" content="Chaque jour de décembre, une porte s’ouvre sur une petite action pour les crevettes.">
+  <meta property="og:title" content="Le calendrier de l’Avent des crevettes">
+  <meta property="og:description" content="Chaque jour de décembre, une porte s’ouvre sur une petite action pour les crevettes.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#9cb3f7">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="crevette.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="crevette.js" defer></script>
+  <script src="jours.js" defer></script>
+  <script src="calendrier.js" defer></script>
+</head>
+<body>
+  <p class="bandeau-test" data-test hidden></p>
+
+  <main>
+    <section class="haut crevette-scene" data-crevette-scene aria-labelledby="titre">
+      <canvas class="crevette-canvas" data-crevette aria-hidden="true"></canvas>
+      <div class="haut-contenu">
+        <div class="titre-boite">
+          <div class="crevette-stage" data-crevette-stage>
+            <noscript><img class="crevette-fallback" src="crevette-jaune.png" alt=""></noscript>
+          </div>
+          <h1 class="titre" id="titre">
+            <span class="petit">Le calendrier de l’Avent des</span>
+            <span class="grand">crevettes</span>
+          </h1>
+        </div>
+        <p class="intro">Chaque jour, une porte. Derrière, une petite action pour les crevettes.</p>
+        <p class="statut" data-statut hidden></p>
+        <a class="btn btn-jaune" href="#calendrier" data-cta><span data-cta-texte>Voir le calendrier</span> <span class="fleche" aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="calendrier" id="calendrier" aria-labelledby="calendrier-titre">
+      <div class="neige" aria-hidden="true"></div>
+      <div class="guirlande" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <h2 class="cache" id="calendrier-titre">Les 24 portes</h2>
+      <ol class="portes" data-portes></ol>
+      <noscript><p class="sans-js">Active JavaScript pour ouvrir les portes.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p>Pas de cookies, pas de suivi. Juste des liens.</p>
+  </footer>
+
+  <p class="message" data-message role="status" aria-live="polite"></p>
+
+  <dialog class="carte" data-carte aria-labelledby="carte-titre">
+    <div class="carte-contenu">
+      <button class="fermer" type="button" data-fermer aria-label="Fermer">×</button>
+      <p class="etiquette" data-carte-date></p>
+      <h2 class="carte-titre" id="carte-titre" data-carte-titre></h2>
+      <p class="carte-texte" data-carte-texte></p>
+      <a class="btn btn-jaune" data-carte-lien target="_blank" rel="noopener noreferrer">J’agis <span class="fleche" aria-hidden="true">→</span></a>
+    </div>
+  </dialog>
+
+  <template data-modele>
+    <li class="case">
+      <button class="case-bouton" type="button">
+        <span class="dedans">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 61 38h34L67 58l11 34-28-20-28 20 11-34L5 38h34z"/></svg>
+        </span>
+        <span class="porte">
+          <span class="face"><span class="num"></span></span>
+          <span class="dos"></span>
+        </span>
+      </button>
+    </li>
+  </template>
+</body>
+</html>

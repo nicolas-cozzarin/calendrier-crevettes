@@ -69,6 +69,10 @@ body {
   box-shadow: 0 0 0 3px var(--jaune);
 }
 
+.defs {
+  position: absolute;
+}
+
 .cache {
   position: absolute !important;
   width: 1px;
@@ -385,19 +389,16 @@ body {
   background: var(--grain), var(--bleu-pale);
   box-shadow: inset 7px 7px 0 rgb(0 25 46 / 0.28);
 }
-/* the drawings: yellow with a navy outline, like the shrimp */
+/* the drawings: yellow crayon like the shrimp, no outline.
+   The yellow stroke only rounds the corners. The crayon texture is the #crayon filter in index.html. */
 .dedans svg {
   width: 60%;
   fill: var(--jaune);
-  stroke: var(--marine);
-  stroke-width: 5;
+  stroke: var(--jaune);
+  stroke-width: 3;
   stroke-linejoin: round;
   stroke-linecap: round;
   overflow: visible;
-}
-.dedans .trait {
-  fill: none;
-  stroke-width: 4;
 }
 .dedans .point {
   fill: var(--marine);
@@ -405,27 +406,26 @@ body {
 }
 .dedans .sombre {
   fill: var(--marine);
+  stroke: var(--marine);
 }
 .dedans .trait-clair {
   fill: none;
   stroke: var(--bleu);
   stroke-width: 4;
 }
-/* seaweed and coral: a wide navy stroke under a narrow yellow one */
-.dedans .ruban-bord {
+/* lines drawn in the background colour: the shell's ribs, the seaweed's middle */
+.dedans .creux {
   fill: none;
-  stroke-width: 17;
+  stroke: var(--bleu-pale);
+  stroke-width: 3.5;
 }
-.dedans .ruban {
+.dedans .bulle {
   fill: none;
-  stroke: var(--jaune);
-  stroke-width: 8;
+  stroke-width: 3;
 }
-.dedans .epais .ruban-bord {
-  stroke-width: 21;
-}
-.dedans .epais .ruban {
-  stroke-width: 11;
+.dedans .branche {
+  fill: none;
+  stroke-width: 12;
 }
 .ouverte .dedans svg {
   animation: etoile 0.6s 0.35s cubic-bezier(0.3, 1.6, 0.5, 1) both;

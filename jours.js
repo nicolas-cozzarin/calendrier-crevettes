@@ -17,12 +17,20 @@ const ANNEE = 2026;
 
 const JOURS = {
   1: {
-    titre: "Un commentaire pour les crevettes",
-    texte: "Laisse un commentaire sur Instagram pour demander la fin de l’abattage des crevettes dans l’eau glacée. Ça prend une minute.",
-    lien: "https://app.activoice.org/campaigns/lidl-mettez-fin-a-lagonie-des-crevettes-interdisez-labattage-dans-leau-glacee/",
+    titre: "Les Journées pour les crevettes",
+    texte: "Inscris-toi à nos Journées pour les crevettes ce week-end et partage l’événement à tes proches pour sensibiliser le plus de personnes possible à la cause.",
+    lien: "https://form.jotform.com/263221888078062",
   },
-  2: { titre: "", texte: "", lien: "" },
-  3: { titre: "", texte: "", lien: "" },
+  2: {
+    titre: "Tague Lidl sur Instagram",
+    texte: "Tague Lidl sur Instagram pour demander la fin de la suffocation des crevettes.",
+    lien: "https://app.activoice.org/campaigns/lidl-mettez-fin-a-lagonie-des-crevettes-interdisez-labattage-dans-leau-glacee?av_ref=958e48b753c785b2",
+  },
+  3: {
+    titre: "Un avis sur Google",
+    texte: "Laisse un avis négatif au siège de Lidl sur Google Review.",
+    lien: "https://app.activoice.org/campaigns/lidl-doit-mettre-fin-a-lagonie-des-crevettes-laissez-un-avis-negatif-sur-google-review/",
+  },
   4: { titre: "", texte: "", lien: "" },
   5: { titre: "", texte: "", lien: "" },
   6: { titre: "", texte: "", lien: "" },

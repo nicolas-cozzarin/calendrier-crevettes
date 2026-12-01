@@ -2,7 +2,7 @@
 
 An advent calendar with 24 doors. Each door opens on its day in December (Paris time) and shows a short card with a link to an action. One page, plain HTML, CSS and JavaScript, no build step. Hosted on GitHub Pages.
 
-Prototype: https://nicolas-cozzarin.github.io/calendrier-crevettes/
+Site: https://calendrierdescrevettes.org/
 
 ## Add a day's action
 

@@ -135,7 +135,7 @@
     bouton.parentElement.classList.add('ouverte');
     remplirCarte(n);
     // Let the door swing open, and give a moment to see what's inside, before the card shows.
-    setTimeout(() => carte.open || carte.showModal(), deja || reduit ? 0 : 2200);
+    setTimeout(() => carte.open || carte.showModal(), deja || reduit ? 0 : 1850);
   }
 
   let minuterie;

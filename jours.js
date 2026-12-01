@@ -16,7 +16,11 @@
 const ANNEE = 2026;
 
 const JOURS = {
-  1: { titre: "", texte: "", lien: "" },
+  1: {
+    titre: "Un commentaire pour les crevettes",
+    texte: "Laisse un commentaire sur Instagram pour demander la fin de l’abattage des crevettes dans l’eau glacée. Ça prend une minute.",
+    lien: "https://app.activoice.org/campaigns/lidl-mettez-fin-a-lagonie-des-crevettes-interdisez-labattage-dans-leau-glacee/",
+  },
   2: { titre: "", texte: "", lien: "" },
   3: { titre: "", texte: "", lien: "" },
   4: { titre: "", texte: "", lien: "" },

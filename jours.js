@@ -43,7 +43,7 @@ const JOURS = {
   },
   6: {
     titre: "Partage notre post",
-    texte: "Partage en story ou republie le post explicatif de notre collectif et de notre campagne sur Instagram.",
+    texte: "Partage en story ou republie le post explicatif de notre collectif et de notre campagne sur Instagram pour éduquer et sensibiliser ton entourage à la souffrance des crevettes.",
     lien: "https://www.instagram.com/p/DfsGvMdCsyF/?img_index=1",
   },
   7: {

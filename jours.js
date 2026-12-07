@@ -52,12 +52,12 @@ const JOURS = {
     lien: "https://shrimphero.org/",
   },
   8: {
-    titre: "Appel",
+    titre: "Appelle Lidl",
     texte: "Appelle le siège de Lidl et demande quand est-ce qu’ils comptent s’engager contre l’asphyxie des crevettes.",
     lien: "https://app.activoice.org/campaigns/appelez-le-siege-de-lidl-pour-leur-demander-des-comptes?av_ref=958e48b753c785b3",
   },
   9: {
-    titre: "Évaluation",
+    titre: "Évalue ton magasin Lidl",
     texte: "Évalue le magasin Lidl le plus proche de chez toi et demande, en tant que client.e, la fin de la suffocation des crevettes.",
     lien: "https://app.activoice.org/campaigns/evaluez-un-supermarche-lidl-proche-de-chez-vous-pour-faire-entendre-la-voix-des-crevettes?av_ref=958e48b753c785b3",
   },

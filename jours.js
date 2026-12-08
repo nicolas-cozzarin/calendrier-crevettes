@@ -57,8 +57,8 @@ const JOURS = {
     lien: "https://app.activoice.org/campaigns/appelez-le-siege-de-lidl-pour-leur-demander-des-comptes?av_ref=958e48b753c785b3",
   },
   9: {
-    titre: "Interpelle le directeur de Lidl",
-    texte: "Interpelle le directeur de Lidl France directement sur sa page LinkedIn et exige qu’il s’engage contre la souffrance des crevettes vendues dans ses magasins.",
+    titre: "Interpelle le directeur de Lidl sur son LinkedIn",
+    texte: "Interpelle le directeur de Lidl France directement sur son dernier post LinkedIn et exige qu’il s’engage contre la souffrance des crevettes vendues dans ses magasins.",
     lien: "https://app.activoice.org/campaigns/interpellez-le-directeur-de-lidl-france-et-demandez-lui-la-fin-de-lasphyxie-des-crevettes/",
   },
   10: { titre: "", texte: "", lien: "" },

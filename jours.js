@@ -22,8 +22,8 @@ const JOURS = {
     lien: "https://form.jotform.com/263221888078062",
   },
   2: {
-    titre: "Tague Lidl sur Instagram",
-    texte: "Tague Lidl sur Instagram pour demander la fin de la suffocation des crevettes.",
+    titre: "Commente les posts de Lidl sur Instagram",
+    texte: "Laisse des commentaires sous les posts Instagram de Lidl pour demander la fin de la suffocation des crevettes.",
     lien: "https://app.activoice.org/campaigns/lidl-mettez-fin-a-lagonie-des-crevettes-interdisez-labattage-dans-leau-glacee?av_ref=958e48b753c785b2",
   },
   3: {
@@ -37,12 +37,12 @@ const JOURS = {
     lien: "https://app.activoice.org/campaigns/99758806-c126-479e-b4fc-db5238159102?av_ref=958e48b753c785b3",
   },
   5: {
-    titre: "Commente Lidl sur X",
+    titre: "Commente les posts de Lidl sur X",
     texte: "Laisse un commentaire sous les posts X de Lidl pour exprimer ton indignation face à la cruauté de l’abattage des crevettes vendues dans ses rayons.",
     lien: "https://app.activoice.org/campaigns/9520f315-3dd7-441d-a3cc-67d51ac8961e?av_ref=958e48b753c785b3",
   },
   6: {
-    titre: "Partage notre post",
+    titre: "Partage le post explicatif de notre campagne",
     texte: "Partage en story ou republie le post explicatif de notre collectif et de notre campagne sur Instagram pour éduquer et sensibiliser ton entourage à la souffrance des crevettes.",
     lien: "https://www.instagram.com/p/DfsGvMdCsyF/?img_index=1",
   },
@@ -52,8 +52,8 @@ const JOURS = {
     lien: "https://shrimphero.org/",
   },
   8: {
-    titre: "Appelle Lidl",
-    texte: "Appelle le siège de Lidl et demande quand est-ce qu’ils comptent s’engager contre l’asphyxie des crevettes.",
+    titre: "Appelle le siège de Lidl",
+    texte: "Appelle le siège de Lidl et demande-leur quand est-ce qu’ils vont s’engager contre l’asphyxie des crevettes.",
     lien: "https://app.activoice.org/campaigns/appelez-le-siege-de-lidl-pour-leur-demander-des-comptes?av_ref=958e48b753c785b3",
   },
   9: {
@@ -72,12 +72,20 @@ const JOURS = {
     lien: "https://app.activoice.org/campaigns/ecrivez-au-service-rse-responsabilite-societale-des-entreprises-de-lidl-et-exigez-la-fin-de-lasphyxie-des-crevettes/",
   },
   12: {
-    titre: "Évalue ton magasin Lidl",
-    texte: "Évalue le magasin Lidl le plus proche de chez toi et demande, en tant que client.e, la fin de la suffocation des crevettes.",
-    lien: "https://app.activoice.org/campaigns/evaluez-un-supermarche-lidl-proche-de-chez-vous-pour-faire-entendre-la-voix-des-crevettes?av_ref=958e48b753c785b3",
+    titre: "Remplis le formulaire de contact de Lidl",
+    texte: "Remplis le formulaire de contact de Lidl et demande un engagement pour les crevettes avec une échéance précise.",
+    lien: "https://app.activoice.org/campaigns/interpellez-lidl-via-leur-formulaire-de-contact/",
   },
-  13: { titre: "", texte: "", lien: "" },
-  14: { titre: "", texte: "", lien: "" },
+  13: {
+    titre: "Évalue sur Google le magasin Lidl le plus proche de chez toi",
+    texte: "Laisse une note et un commentaire négatif sur Google Maps au supermarché Lidl de ton coin.",
+    lien: "https://app.activoice.org/campaigns/af0406dd-07f2-4dd0-9769-e31e4413624d/",
+  },
+  14: {
+    titre: "Commente la vidéo YouTube de Lidl France",
+    texte: "Laisse un commentaire sous la dernière vidéo YouTube de Lidl pour leur rappeler que les crevettes, elles, sont loin de célébrer les fêtes de fin d’année.",
+    lien: "https://app.activoice.org/campaigns/commente-la-video-youtube-de-lidl?av_ref=958e48b753c785b3",
+  },
   15: { titre: "", texte: "", lien: "" },
   16: { titre: "", texte: "", lien: "" },
   17: { titre: "", texte: "", lien: "" },

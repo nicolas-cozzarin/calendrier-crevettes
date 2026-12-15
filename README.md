@@ -12,7 +12,7 @@ Everything is in [`jours.js`](jours.js), one line per day:
 1: { titre: "Signe la pétition", texte: "Deux minutes pour les crevettes.", lien: "https://…" },
 ```
 
-- `lien`: the action's address. It must start with `https://`, or the door shows « Bientôt ».
+- `lien`: the action's address. It must start with `https://`, or with `mailto:` for an email (like `mailto:presse@lidl.fr`). Otherwise the door shows « Bientôt ».
 - `titre` and `texte` are optional.
 - Keep the quotes and the comma at the end of the line.
 
@@ -64,7 +64,7 @@ The `github.io` address then redirects to the domain, and `?jour=` stops working
 - No cookies, no analytics, no storage, nothing loaded from another site. The font is hosted here.
 - A Content-Security-Policy in `index.html` only allows this site's own files.
 - Links open in a new tab, with no referrer: the action sites don't see where visitors came from.
-- Only `https://` links are accepted in `jours.js`.
+- Only `https://` links, and `mailto:` email links, are accepted in `jours.js`.
 
 ## Files
 

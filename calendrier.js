@@ -61,11 +61,11 @@
     return Math.min(j, NB_PORTES + 1);
   }
 
-  // Only https links. Anything else (a typo, a javascript: link) counts as no link.
+  // Only https and mailto links. Anything else (a typo, a javascript: link) counts as no link.
   function lienSur(lien) {
     try {
       const url = new URL(lien);
-      return url.protocol === 'https:' ? url.href : '';
+      return url.protocol === 'https:' || url.protocol === 'mailto:' ? url.href : '';
     } catch {
       return '';
     }
@@ -128,6 +128,9 @@
     bouton.hidden = !lien && !exemple;
     if (lien) bouton.href = lien;
     else bouton.removeAttribute('href');
+    // An email link opens the mail app: a new tab would stay empty.
+    if (lien.startsWith('mailto:')) bouton.removeAttribute('target');
+    else bouton.target = '_blank';
   }
 
   function ouvrir(bouton, n) {

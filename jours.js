@@ -5,6 +5,7 @@
     titre  short title on the card (optional)
     texte  one short sentence under the title (optional)
     lien   the action's address, starting with https://
+           (or mailto: followed by an email address, to open a new email)
 
   A door without a link shows « Bientôt ». Each door opens on its own day (Paris time)
   and stays open after that. Keep the quotes, and the comma at the end of each line.
@@ -86,10 +87,22 @@ const JOURS = {
     texte: "Laisse un commentaire sous la dernière vidéo YouTube de Lidl pour leur rappeler que les crevettes, elles, sont loin de célébrer les fêtes de fin d’année.",
     lien: "https://app.activoice.org/campaigns/commente-la-video-youtube-de-lidl?av_ref=958e48b753c785b3",
   },
-  15: { titre: "", texte: "", lien: "" },
-  16: { titre: "", texte: "", lien: "" },
+  15: {
+    titre: "Écris au service client de Lidl",
+    texte: "Écris un mail au service client de Lidl pour faire part de ton indignation en tant que client.e.",
+    lien: "https://app.activoice.org/campaigns/ecrivez-au-service-client-de-lidl-france?av_ref=958e48b753c785b3",
+  },
+  16: {
+    titre: "Appelle un Lidl près de chez toi",
+    texte: "Appelle un magasin Lidl proche de chez toi pour leur faire part de tes préoccupations concernant l’abattage des crevettes.",
+    lien: "https://app.activoice.org/campaigns/appelez-le-lidl-le-plus-proche-de-chez-vous?av_ref=958e48b753c785b3",
+  },
   17: { titre: "", texte: "", lien: "" },
-  18: { titre: "", texte: "", lien: "" },
+  18: {
+    titre: "Écris au service presse de Lidl",
+    texte: "Écris un mail au service presse de Lidl pour leur demander de se concentrer sur les sujets qui comptent : la souffrance animale.",
+    lien: "mailto:presse@lidl.fr",
+  },
   19: { titre: "", texte: "", lien: "" },
   20: { titre: "", texte: "", lien: "" },
   21: { titre: "", texte: "", lien: "" },

@@ -97,7 +97,11 @@ const JOURS = {
     texte: "Appelle un magasin Lidl proche de chez toi pour leur faire part de tes préoccupations concernant l’abattage des crevettes.",
     lien: "https://app.activoice.org/campaigns/appelez-le-lidl-le-plus-proche-de-chez-vous?av_ref=958e48b753c785b3",
   },
-  17: { titre: "", texte: "", lien: "" },
+  17: {
+    titre: "Commente la page Facebook de Lidl France",
+    texte: "Laisse un commentaire sous n’importe quelle publication Facebook de Lidl France pour demander un engagement clair contre l’asphyxie des crevettes.",
+    lien: "https://app.activoice.org/campaigns/commentez-la-page-facebook-de-lidl-france?av_ref=958e48b753c785b3",
+  },
   18: {
     titre: "Écris au service presse de Lidl",
     texte: "Écris un mail au service presse de Lidl pour leur demander de se concentrer sur les sujets qui comptent : la souffrance animale.",

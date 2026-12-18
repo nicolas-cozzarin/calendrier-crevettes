@@ -103,9 +103,9 @@ const JOURS = {
     lien: "https://app.activoice.org/campaigns/commentez-la-page-facebook-de-lidl-france?av_ref=958e48b753c785b3",
   },
   18: {
-    titre: "Écris au service presse de Lidl",
-    texte: "Écris un mail au service presse de Lidl pour leur demander de se concentrer sur les sujets qui comptent : la souffrance animale.",
-    lien: "mailto:presse@lidl.fr",
+    titre: "Écris à la plateforme « bien-être animal » de Lidl",
+    texte: "Écris un mail à la plateforme « bien-être animal » de Lidl pour réclamer plus de cohérence dans leur démarche, et un engagement pour les crevettes.",
+    lien: "https://app.activoice.org/campaigns/ecrivez-a-la-plateforme-bien-etre-animal-de-lidl-france-pour-leur-demander-dinclure-les-crevettes-dans-leur-demarche/",
   },
   19: { titre: "", texte: "", lien: "" },
   20: { titre: "", texte: "", lien: "" },

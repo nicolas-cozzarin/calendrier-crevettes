@@ -107,7 +107,11 @@ const JOURS = {
     texte: "Écris un mail à la plateforme « bien-être animal » de Lidl pour réclamer plus de cohérence dans leur démarche, et un engagement pour les crevettes.",
     lien: "https://app.activoice.org/campaigns/ecrivez-a-la-plateforme-bien-etre-animal-de-lidl-france-pour-leur-demander-dinclure-les-crevettes-dans-leur-demarche/",
   },
-  19: { titre: "", texte: "", lien: "" },
+  19: {
+    titre: "Commente la page LinkedIn de Lidl France et tague Noé de Paepe",
+    texte: "Laisse un commentaire sous une publication LinkedIn de Lidl France et tague le chef de projet RSE Noé de Paepe pour que les crevettes soient incluses dans leur politique de bien-être animal.",
+    lien: "https://app.activoice.org/campaigns/commentez-la-page-linkedin-de-lidl-france-et-taguez-noe-de-paepe/",
+  },
   20: { titre: "", texte: "", lien: "" },
   21: { titre: "", texte: "", lien: "" },
   22: { titre: "", texte: "", lien: "" },

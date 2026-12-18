@@ -115,6 +115,14 @@ const JOURS = {
   20: { titre: "", texte: "", lien: "" },
   21: { titre: "", texte: "", lien: "" },
   22: { titre: "", texte: "", lien: "" },
-  23: { titre: "", texte: "", lien: "" },
-  24: { titre: "", texte: "", lien: "" },
+  23: {
+    titre: "Une recette de crevettes… sans crevettes",
+    texte: "Réalise et partage cette recette de crevettes végétale. Parfait pour sensibiliser ton entourage pendant les fêtes : les crevettes sont nos amies, et on ne mange pas ses ami.es !",
+    lien: "https://www.instagram.com/p/Dg4w7FRxvjH/",
+  },
+  24: {
+    titre: "Méditation animaliste et artistique",
+    texte: "En exclusivité ce 24 décembre, on te propose une méditation animaliste centrée sur les crevettes, guidée par l’artiste peintresse engagée Willène Pilate. Merci pour ton engagement !",
+    lien: "https://youtu.be/DagUVXT9tEA",
+  },
 };

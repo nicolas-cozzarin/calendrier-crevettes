@@ -112,7 +112,11 @@ const JOURS = {
     texte: "Laisse un commentaire sous une publication LinkedIn de Lidl France et tague le chef de projet RSE Noé de Paepe pour que les crevettes soient incluses dans leur politique de bien-être animal.",
     lien: "https://app.activoice.org/campaigns/commentez-la-page-linkedin-de-lidl-france-et-taguez-noe-de-paepe/",
   },
-  20: { titre: "", texte: "", lien: "" },
+  20: {
+    titre: "Note l’application Lidl Plus",
+    texte: "Note l’application de Lidl directement sur ton Apple ou Google store et laisse un avis visible pour leurs client.es.",
+    lien: "https://app.activoice.org/campaigns/evaluez-lapplication-lidl-plus-pour-porter-la-question-des-crevettes-devant-les-clientes-de-lenseigne?av_ref=958e48b753c785b3",
+  },
   21: { titre: "", texte: "", lien: "" },
   22: { titre: "", texte: "", lien: "" },
   23: {

@@ -122,7 +122,11 @@ const JOURS = {
     texte: "Écris au service presse de Lidl en jouant les innocent.es : tu as entendu parler de la souffrance des crevettes d’élevage et tu te demandes ce qui est prévu chez Lidl…",
     lien: "https://app.activoice.org/campaigns/ecrivez-au-service-presse-de-lidl-france-pour-poser-des-questions?av_ref=958e48b753c785b3",
   },
-  22: { titre: "", texte: "", lien: "" },
+  22: {
+    titre: "Une recette de crevettes… sans crevettes",
+    texte: "Réalise et partage cette recette de crevettes végétales. Parfait pour sensibiliser ton entourage pendant les fêtes : les crevettes sont nos amies, et on ne mange pas ses ami.es !",
+    lien: "https://www.instagram.com/p/Dg4w7FRxvjH/",
+  },
   23: {
     titre: "Une recette de crevettes… sans crevettes",
     texte: "Réalise et partage cette recette de crevettes végétale. Parfait pour sensibiliser ton entourage pendant les fêtes : les crevettes sont nos amies, et on ne mange pas ses ami.es !",

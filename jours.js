@@ -64,12 +64,12 @@ const JOURS = {
   },
   10: {
     titre: "Tague Lidl sur notre page Instagram",
-    texte: "Tague @lidlfrance sous les posts de La Voix des Crevettes et demande-leur un engagement pour les crevettes. Reste simple, un « engagez-vous maintenant » ou un simple tag suffit.",
+    texte: "Tague @lidlfrance sous les posts de La Voix des Crevettes et demande-leur un engagement pour les crevettes. Reste simple, un « engagez-vous maintenant » ou un simple tag suffit.",
     lien: "https://www.instagram.com/lavoixdescrevettes/",
   },
   11: {
     titre: "Écris au service RSE de Lidl",
-    texte: "Écris un mail au service Responsabilité Sociétale des Entreprises pour leur demander d’inclure les crevettes dans leur démarche « bien-être animal » et de s’engager contre leur abattage par suffocation.",
+    texte: "Écris un mail au service Responsabilité Sociétale des Entreprises pour leur demander d’inclure les crevettes dans leur démarche « bien-être animal » et de s’engager contre leur abattage par suffocation.",
     lien: "https://app.activoice.org/campaigns/ecrivez-au-service-rse-responsabilite-societale-des-entreprises-de-lidl-et-exigez-la-fin-de-lasphyxie-des-crevettes/",
   },
   12: {
@@ -103,8 +103,8 @@ const JOURS = {
     lien: "https://app.activoice.org/campaigns/commentez-la-page-facebook-de-lidl-france?av_ref=958e48b753c785b3",
   },
   18: {
-    titre: "Écris à la plateforme « bien-être animal » de Lidl",
-    texte: "Écris un mail à la plateforme « bien-être animal » de Lidl pour réclamer plus de cohérence dans leur démarche, et un engagement pour les crevettes.",
+    titre: "Écris à la plateforme « bien-être animal » de Lidl",
+    texte: "Écris un mail à la plateforme « bien-être animal » de Lidl pour réclamer plus de cohérence dans leur démarche, et un engagement pour les crevettes.",
     lien: "https://app.activoice.org/campaigns/ecrivez-a-la-plateforme-bien-etre-animal-de-lidl-france-pour-leur-demander-dinclure-les-crevettes-dans-leur-demarche/",
   },
   19: {
@@ -117,16 +117,20 @@ const JOURS = {
     texte: "Note l’application de Lidl directement sur ton Apple ou Google store et laisse un avis visible pour leurs client.es.",
     lien: "https://app.activoice.org/campaigns/evaluez-lapplication-lidl-plus-pour-porter-la-question-des-crevettes-devant-les-clientes-de-lenseigne?av_ref=958e48b753c785b3",
   },
-  21: { titre: "", texte: "", lien: "" },
+  21: {
+    titre: "Écris au service presse de Lidl",
+    texte: "Écris au service presse de Lidl en jouant les innocent.es : tu as entendu parler de la souffrance des crevettes d’élevage et tu te demandes ce qui est prévu chez Lidl…",
+    lien: "https://app.activoice.org/campaigns/ecrivez-au-service-presse-de-lidl-france-pour-poser-des-questions?av_ref=958e48b753c785b3",
+  },
   22: { titre: "", texte: "", lien: "" },
   23: {
     titre: "Une recette de crevettes… sans crevettes",
-    texte: "Réalise et partage cette recette de crevettes végétale. Parfait pour sensibiliser ton entourage pendant les fêtes : les crevettes sont nos amies, et on ne mange pas ses ami.es !",
+    texte: "Réalise et partage cette recette de crevettes végétale. Parfait pour sensibiliser ton entourage pendant les fêtes : les crevettes sont nos amies, et on ne mange pas ses ami.es !",
     lien: "https://www.instagram.com/p/Dg4w7FRxvjH/",
   },
   24: {
     titre: "Méditation animaliste et artistique",
-    texte: "En exclusivité ce 24 décembre, on te propose une méditation animaliste centrée sur les crevettes, guidée par l’artiste peintresse engagée Willène Pilate. Merci pour ton engagement !",
+    texte: "En exclusivité ce 24 décembre, on te propose une méditation animaliste centrée sur les crevettes, guidée par l’artiste peintresse engagée Willène Pilate. Merci pour ton engagement !",
     lien: "https://youtu.be/DagUVXT9tEA",
   },
 };

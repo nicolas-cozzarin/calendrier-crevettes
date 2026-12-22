@@ -128,9 +128,9 @@ const JOURS = {
     lien: "https://www.instagram.com/p/Dg4w7FRxvjH/",
   },
   23: {
-    titre: "Une recette de crevettes… sans crevettes",
-    texte: "Réalise et partage cette recette de crevettes végétale. Parfait pour sensibiliser ton entourage pendant les fêtes : les crevettes sont nos amies, et on ne mange pas ses ami.es !",
-    lien: "https://www.instagram.com/p/Dg4w7FRxvjH/",
+    titre: "Activité créative pour les crevettes [PDF]",
+    texte: "Place à un moment créatif pour se recentrer : apprends à dessiner une crevette vivante et/ou à la colorier. Document gratuit à télécharger et à partager, pour sensibiliser les petit.es comme les grand.es ! Envoie-nous les photos de tes créations sur Instagram !",
+    lien: "https://calendrierdescrevettes.org/activite-creative-crevettes.pdf",
   },
   24: {
     titre: "Méditation animaliste et artistique",
